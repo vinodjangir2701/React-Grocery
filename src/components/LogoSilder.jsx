@@ -1,16 +1,16 @@
 const logos = [
-  "src/assets/walmart.svg",
-  "src/assets/grocery-outlet.svg",
-  "src/assets/heb.svg",
-  "src/assets/meijer.svg",
-  "src/assets/publix.svg",
-  "src/assets/raleys.svg",
-  "src/assets/sams-club.svg",
-  "src/assets/shoprite.svg",
-  "src/assets/target.svg",
-  "src/assets/the-fresh-market.svg",
-  "src/assets/wegmans.svg",
-  "src/assets/whole-foods.svg",
+  "/assets/walmart.svg",
+  "/assets/grocery-outlet.svg",
+  "/assets/heb.svg",
+  "/assets/meijer.svg",
+  "/assets/publix.svg",
+  "/assets/raleys.svg",
+  "/assets/sams-club.svg",
+  "/assets/shoprite.svg",
+  "/assets/target.svg",
+  "/assets/the-fresh-market.svg",
+  "/assets/wegmans.svg",
+  "/assets/whole-foods.svg",
 ];
 export default function LogoSilder() {
   return (

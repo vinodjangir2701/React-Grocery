@@ -135,7 +135,7 @@ export default function Header() {
         {/* Center Logo */}
         <div className="absolute left-1/2 -translate-x-1/2 hlogo">
           <a href="" lassName="text-3xl font-bold tracking-wider text-slate-800">
-            <img src="src/assets/logo.svg" alt="" />
+            <img src="assets/logo.svg" alt="" />
           </a>
         </div>
 
